@@ -2,7 +2,7 @@ This document provides a guide on how to install Moonraker & Mainsail on a Raspb
 Pi running Raspian/Rasperry Pi OS. Other SBCs and/or linux distributions
 may work, however they may need a custom install script.
 
-**Please don't use a octopi image!!!**
+:warning: **Please don't use a octopi image!!!**
 
 ## Installing operation system image
 It's recommend to use a clean Raspberry Pi OS 32-bit Lite (previosly called Raspbian)
