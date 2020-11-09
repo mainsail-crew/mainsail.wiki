@@ -9,4 +9,3 @@ section and add the resolutions `32x32,400x300`. Save the file and restart your 
 Now you should see a preview in the filemanager and if you will start a new job.
 
 ![Screenshot gcode thumbnail](https://github.com/meteyou/mainsail/blob/master/docs/images/screenshot-gcode-thumbnail.png)
-![Screenshot gcode thumbnail](images/screenshot-gcode-thumbnail.png)
