@@ -1,20 +1,22 @@
-## virtual_sdcard for gcode upload
-```
+## virtual_sdcard
+for gcode upload
+```ini
 [virtual_sdcard]
 path: ~/sdcard
 ```
 
-## display_status for messages in status panel
-```
-#is required to load the display_status module in klipper
+## display_status
+is required to load the display_status module for display messages in status panel
+```ini
 [display_status]
 ```
 
-## pause / resume / cancel macros
-```
-#is required to load the pause_resume module in klipper
+## pause / resume / cance_print
+is required to load the pause_resume module in klipper
+```ini
 [pause_resume]
-
+```
+```ini
 [gcode_macro PAUSE]
 rename_existing: BASE_PAUSE
 default_parameter_X: 230    #edit to your park position
@@ -29,7 +31,8 @@ gcode:
     G1 Z{Z}
     G90
     G1 X{X} Y{Y} F6000
-
+```
+```ini
 [gcode_macro RESUME]
 rename_existing: BASE_RESUME
 default_parameter_E: 1      #edit to your retract length
@@ -39,7 +42,8 @@ gcode:
     G90
     RESTORE_GCODE_STATE NAME=PAUSE_state MOVE=1
     BASE_RESUME
-
+```
+```ini
 [gcode_macro CANCEL_PRINT]
 rename_existing: BASE_CANCEL_PRINT
 gcode:
