@@ -1,5 +1,3 @@
-# Update Mainsail
-
 ## Update Klipper
 ```
 cd ~/klipper
