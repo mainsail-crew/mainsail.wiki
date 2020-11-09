@@ -1,7 +1,7 @@
 Welcome to the mainsail wiki!
 
-- [Installation](installation.md)
-- [Update](update.md)
-- [Printer.cfg](printer_cfg.md)
-- [Slicer upload](slicer-upload.md)
-- [Gcode thumbnails](gcode-thumbnails.md)
+- [Installation](Installation.md)
+- [Update](Update.md)
+- [Printer.cfg](Printer_cfg.md)
+- [Slicer upload](Slicer-upload)
+- [Gcode thumbnails](gcode-thumbnails)
