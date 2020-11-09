@@ -1,22 +1,22 @@
 ## virtual_sdcard
 for gcode upload
-```ini
+```yaml
 [virtual_sdcard]
 path: ~/sdcard
 ```
 
 ## display_status
 is required to load the display_status module for display messages in status panel
-```ini
+```yaml
 [display_status]
 ```
 
 ## pause / resume / cance_print
 is required to load the pause_resume module in klipper
-```ini
+```yaml
 [pause_resume]
 ```
-```ini
+```yaml
 [gcode_macro PAUSE]
 rename_existing: BASE_PAUSE
 default_parameter_X: 230    #edit to your park position
@@ -32,7 +32,7 @@ gcode:
     G90
     G1 X{X} Y{Y} F6000
 ```
-```ini
+```yaml
 [gcode_macro RESUME]
 rename_existing: BASE_RESUME
 default_parameter_E: 1      #edit to your retract length
@@ -43,7 +43,7 @@ gcode:
     RESTORE_GCODE_STATE NAME=PAUSE_state MOVE=1
     BASE_RESUME
 ```
-```ini
+```yaml
 [gcode_macro CANCEL_PRINT]
 rename_existing: BASE_CANCEL_PRINT
 gcode:
@@ -55,7 +55,7 @@ gcode:
 
 ## customize klipper default commands
 for example, if you want to adjust the BED_MESH_CALIBRATE command, which will execute under "heightmap > calibrate".
-```ini
+```yaml
 [gcode_macro BED_MESH_CALIBRATE]
 rename_existing: BASE_BED_MESH_CALIBRATE
 gcode:
