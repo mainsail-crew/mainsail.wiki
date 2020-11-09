@@ -1,4 +1,3 @@
-# Installation
 This document provides a guide on how to install Moonraker & Mainsail on a Raspberry
 Pi running Raspian/Rasperry Pi OS. Other SBCs and/or linux distributions
 may work, however they may need a custom install script.
