@@ -55,7 +55,7 @@ gcode:
 
 ## customize klipper default commands
 for example, if you want to adjust the BED_MESH_CALIBRATE command, which will execute under "heightmap > calibrate".
-```
+```ini
 [gcode_macro BED_MESH_CALIBRATE]
 rename_existing: BASE_BED_MESH_CALIBRATE
 gcode:
