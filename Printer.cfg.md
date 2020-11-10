@@ -11,7 +11,7 @@ is required to load the display_status module for display messages in status pan
 [display_status]
 ```
 
-## pause / resume / cance_print
+## pause / resume / cancel_print
 is required to load the pause_resume module in klipper
 ```yaml
 [pause_resume]
