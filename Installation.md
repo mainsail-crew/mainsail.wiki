@@ -277,7 +277,7 @@ Now it should be possible to open the interface: `http://<printer-ip>/`.
 if you want to get the full experience with mainsail and klipper virtual_sdcard print,
 you should use these macros, or use them as templates for your own.
 
-[Link to the printer.cfg doc](printer_cfg.md)
+[Link to the printer.cfg doc](printer.cfg)
 
 ### Change the Hostname (optional)
 to use the hostname instate of the ip, you can install the avahi-daemon:
