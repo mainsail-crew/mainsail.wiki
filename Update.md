@@ -33,7 +33,7 @@ If you see a content like this
 ### Update moonraker dependence
 This is only nessasary, if your moonraker version is older than 31. october 2020.
 ```
-~/moonraker/scripts/install-moonraker.sh
+~/moonraker/scripts/install-moonraker.sh -r
 ```
 
 ## Update Mainsail (webinterface)
