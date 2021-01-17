@@ -1,1 +1,1 @@
-Moved to [meteyou.github.io/mainsail](https://meteyou.github.io/mainsail/)
+Moved to [https://docs.mainsail.app/](https://docs.mainsail.app/)
