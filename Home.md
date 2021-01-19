@@ -1,1 +1,1 @@
-Moved to [https://docs.mainsail.app/](https://docs.mainsail.app/)
+Moved to [https://docs.mainsail.xyz/](https://docs.mainsail.xyz/)
